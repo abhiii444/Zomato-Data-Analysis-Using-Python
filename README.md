@@ -82,7 +82,7 @@ This study helps food businesses, analysts, and restaurants optimize:
 
 ---
 
-## 🧑‍💻 Author
+## Author
 
 Developed by **Abhi**
 
